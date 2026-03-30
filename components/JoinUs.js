@@ -88,7 +88,7 @@ export const JoinUs = () => {
                 {config?.featureFlags?.isHiringCAP ? '*' : ''}, no matter your
                 background/faculty, until&nbsp;
               </Body>
-              <Body withGradient>{config?.hiring?.deadline}</Body>
+              <Body withGradient>{config?.hiring?.deadline || 'April 2nd at 11:59 PM PST'}</Body>
               <Body>.</Body>
             </MixedTextParagraph>
             {/* <Body>
@@ -115,9 +115,7 @@ export const JoinUs = () => {
               width='212px'
               height='48px'
               hollow
-              href={
-                config?.featureFlags?.isHiring && config?.hiring?.packageLink
-              }
+              href={config?.hiring?.packageLink || 'https://drive.google.com/file/u/4/d/1B_5hCP1B-mDsqCrOstYXN7pQAyUp2g_t/view?usp=sharing'}
               rel='noreferrer noopener'
               target='_blank'
             >
@@ -126,7 +124,7 @@ export const JoinUs = () => {
             <StyledButton
               width='212px'
               height='48px'
-              href={config?.featureFlags?.isHiring && config?.hiring?.formLink}
+              href={config?.hiring?.formLink || 'https://docs.google.com/forms/u/4/d/e/1FAIpQLSc81kwlXO2ijoqIvAadGwM1F1N5zh4D9N-Qdur9C27dGwhPlA/viewform?usp=header'}
               rel='noreferrer noopener'
               target='_blank'
             >
